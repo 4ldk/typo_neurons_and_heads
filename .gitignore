@@ -1,0 +1,10 @@
+__pycache__/
+outputs/
+data/gemma-2*/
+data/Llama*/
+data/Qwen*/
+a.py
+logs/
+scripts/*
+!run.sh
+!preparation.sh
